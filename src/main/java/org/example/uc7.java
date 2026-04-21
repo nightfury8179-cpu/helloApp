@@ -1,5 +1,6 @@
 package org.example;
 
+public class uc7 package org.example;
 public class uc7 {
     public static void main(String[] args) {
         String names;
