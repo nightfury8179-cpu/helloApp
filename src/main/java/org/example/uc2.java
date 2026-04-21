@@ -1,0 +1,17 @@
+package org.example;
+
+public class uc2 {
+    public static void main(String[] args) {
+        String name;
+
+        // Check if at least one argument is provided
+        if (args.length > 0) {
+            name = args[0];  // First command-line argument
+        } else {
+            name = "charan";  // Default value
+        }
+
+        // Display personalized greeting
+        System.out.println("Hello, " + name + "!");
+    }
+}
